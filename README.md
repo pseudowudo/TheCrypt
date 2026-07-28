@@ -8,7 +8,7 @@ TheCrypt is designed with a modular architecture, separating public interfaces (
 
 # 🚧 Project Status
 
-## Completed
+## Partially Completed
 
 ### Classical Cryptography
 
